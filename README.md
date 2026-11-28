@@ -24,7 +24,7 @@
 
 <!-- stats:start -->
 
-**6,507** contributions in the past year · **171** this week · **2-day** current streak
+**6,509** contributions in the past year · **173** this week · **2-day** current streak
 
 | project | commits | repos | stack | activity |
 | --- | --: | --: | --- | --- |
@@ -39,8 +39,8 @@
 
 | project | commits | pushed |
 | --- | --: | --- |
-| Academic Work | 362 | 15 minutes ago |
-| private work (49 repos) | 1 | 1 day ago |
+| Academic Work | 362 | 16 minutes ago |
+| private work (49 repos) | 1 | 2 days ago |
 | open-playroom | 2 | 9 days ago |
 
 <sub>Regenerated daily by <a href="./render.ts">render.ts</a> — last run 2026-11-28. The same numbers as data: <a href="./ship-log.json">ship-log.json</a>.</sub>
