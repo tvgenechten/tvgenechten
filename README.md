@@ -24,7 +24,7 @@
 
 <!-- stats:start -->
 
-**6,509** contributions in the past year · **96** this week · **2-day** current streak
+**6,514** contributions in the past year · **101** this week · **3-day** current streak
 
 | project | commits | repos | stack | activity |
 | --- | --: | --: | --- | --- |
@@ -33,15 +33,15 @@
 
 **Languages** (last 12 months): TypeScript 48% · Java 26% · Blade 11% · C# 6% · PHP 4% · Dart 2%
 
-**Contributions** (2025-11-30 → 2026-11-29): 258 active days of 365 · longest streak **106 days** · busiest week **469** · busiest day **142** · **68** repositories touched · building since sep 2024
+**Contributions** (2025-11-30 → 2026-11-29): 259 active days of 365 · longest streak **106 days** · busiest week **469** · busiest day **142** · **68** repositories touched · building since sep 2024
 
 **Pushed in the last 14 days**
 
 | project | commits | pushed |
 | --- | --: | --- |
-| Academic Work | 294 | 30 minutes ago |
+| Academic Work | 294 | 44 minutes ago |
+| open-playroom | 4 | 2 hours ago |
 | private work (49 repos) | 1 | 2 days ago |
-| open-playroom | 2 | 10 days ago |
 
 <sub>Regenerated daily by <a href="./render.ts">render.ts</a> — last run 2026-11-29. The same numbers as data: <a href="./ship-log.json">ship-log.json</a>.</sub>
 
