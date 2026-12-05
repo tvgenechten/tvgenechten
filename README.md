@@ -24,12 +24,12 @@
 
 <!-- stats:start -->
 
-**6,857** contributions in the past year · **342** this week · **9-day** current streak
+**6,894** contributions in the past year · **379** this week · **9-day** current streak
 
 | project | commits | repos | stack | activity |
 | --- | --: | --: | --- | --- |
 | OnShift | 1,751 | 4 | java · next.js · react native expo · react | pushed 4 weeks ago |
-| Academic Work | 2,501 | 8 | c# · typescript · php · blade | since sep 2024 |
+| Academic Work | 2,536 | 8 | c# · typescript · php · blade | since sep 2024 |
 
 **Languages** (last 12 months): TypeScript 48% · Java 26% · Blade 11% · C# 6% · PHP 4% · Dart 2%
 
@@ -39,8 +39,8 @@
 
 | project | commits | pushed |
 | --- | --: | --- |
-| Academic Work | 181 | 33 minutes ago |
-| private work (49 repos) | 7 | 1 day ago |
+| Academic Work | 216 | 28 minutes ago |
+| private work (49 repos) | 7 | 2 days ago |
 | open-playroom | 2 | 6 days ago |
 
 <sub>Regenerated daily by <a href="./render.ts">render.ts</a> — last run 2026-12-05. The same numbers as data: <a href="./ship-log.json">ship-log.json</a>.</sub>
