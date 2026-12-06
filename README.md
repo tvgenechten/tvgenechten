@@ -24,23 +24,23 @@
 
 <!-- stats:start -->
 
-**6,918** contributions in the past year · **397** this week · **10-day** current streak
+**7,013** contributions in the past year · **492** this week · **10-day** current streak
 
 | project | commits | repos | stack | activity |
 | --- | --: | --: | --- | --- |
 | OnShift | 1,751 | 4 | java · next.js · react native expo · react | pushed 4 weeks ago |
-| Academic Work | 2,536 | 8 | c# · typescript · php · blade | since sep 2024 |
+| Academic Work | 2,601 | 8 | c# · typescript · php · blade | since sep 2024 |
 
 **Languages** (last 12 months): TypeScript 48% · Java 26% · Blade 11% · C# 6% · PHP 4% · Dart 2%
 
-**Contributions** (2025-12-07 → 2026-12-06): 264 active days of 365 · longest streak **106 days** · busiest week **471** · busiest day **142** · **68** repositories touched · building since sep 2024
+**Contributions** (2025-12-07 → 2026-12-06): 264 active days of 365 · longest streak **106 days** · busiest week **492** · busiest day **142** · **69** repositories touched · building since sep 2024
 
 **Pushed in the last 14 days**
 
 | project | commits | pushed |
 | --- | --: | --- |
-| Academic Work | 212 | 1 minutes ago |
-| private work (49 repos) | 7 | 2 days ago |
+| Academic Work | 277 | 3 minutes ago |
+| private work (50 repos) | 10 | 7 hours ago |
 | open-playroom | 2 | 7 days ago |
 
 <sub>Regenerated daily by <a href="./render.ts">render.ts</a> — last run 2026-12-06. The same numbers as data: <a href="./ship-log.json">ship-log.json</a>.</sub>
