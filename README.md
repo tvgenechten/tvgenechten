@@ -39,7 +39,7 @@
 
 | project | commits | pushed |
 | --- | --: | --- |
-| Academic Work | 419 | 2 minutes ago |
+| Academic Work | 409 | 3 hours ago |
 | private work (52 repos) | 18 | 5 days ago |
 
 <sub>Regenerated daily by <a href="./render.ts">render.ts</a> — last run 2026-12-17. The same numbers as data: <a href="./ship-log.json">ship-log.json</a>.</sub>

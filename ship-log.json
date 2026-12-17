@@ -41,7 +41,7 @@
       ],
       "meta": "since",
       "firstCreatedAt": "2024-09-17T12:58:57Z",
-      "lastPushedAt": "2026-12-16T23:58:56Z",
+      "lastPushedAt": "2026-12-17T03:09:48Z",
       "active": true
     }
   ],
@@ -92,8 +92,8 @@
       "id": "academic",
       "repo": null,
       "repoCount": 8,
-      "commits": 419,
-      "pushedAt": "2026-12-16T23:58:56Z"
+      "commits": 409,
+      "pushedAt": "2026-12-17T03:09:48Z"
     },
     {
       "kind": "private",
