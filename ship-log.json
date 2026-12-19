@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedOn": "2026-12-18",
+  "generatedOn": "2026-12-19",
   "login": "tvgenechten",
   "contributions": {
     "pastYear": 7651,
@@ -41,7 +41,7 @@
       ],
       "meta": "since",
       "firstCreatedAt": "2024-09-17T12:58:57Z",
-      "lastPushedAt": "2026-12-18T14:07:45Z",
+      "lastPushedAt": "2026-12-19T03:09:53Z",
       "active": true
     }
   ],
@@ -88,6 +88,14 @@
   },
   "recent": [
     {
+      "kind": "project",
+      "id": "academic",
+      "repo": null,
+      "repoCount": 8,
+      "commits": 378,
+      "pushedAt": "2026-12-19T03:09:53Z"
+    },
+    {
       "kind": "public",
       "id": null,
       "repo": "tvgenechten/scoolio-demo",
@@ -102,14 +110,6 @@
       "repoCount": 52,
       "commits": 11,
       "pushedAt": "2026-12-18T15:56:05Z"
-    },
-    {
-      "kind": "project",
-      "id": "academic",
-      "repo": null,
-      "repoCount": 8,
-      "commits": 426,
-      "pushedAt": "2026-12-18T14:07:45Z"
     }
   ],
   "windows": {
