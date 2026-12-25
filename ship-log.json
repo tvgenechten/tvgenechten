@@ -41,7 +41,7 @@
       ],
       "meta": "since",
       "firstCreatedAt": "2024-09-17T12:58:57Z",
-      "lastPushedAt": "2026-12-24T05:32:52Z",
+      "lastPushedAt": "2026-12-25T03:11:55Z",
       "active": true
     }
   ],
@@ -88,20 +88,20 @@
   },
   "recent": [
     {
-      "kind": "project",
-      "id": "academic",
-      "repo": null,
-      "repoCount": 8,
-      "commits": 149,
-      "pushedAt": "2026-12-24T05:32:52Z"
-    },
-    {
       "kind": "private",
       "id": null,
       "repo": null,
       "repoCount": 53,
       "commits": 8,
-      "pushedAt": "2026-12-23T12:49:21Z"
+      "pushedAt": "2026-12-25T03:45:53Z"
+    },
+    {
+      "kind": "project",
+      "id": "academic",
+      "repo": null,
+      "repoCount": 8,
+      "commits": 149,
+      "pushedAt": "2026-12-25T03:11:55Z"
     },
     {
       "kind": "public",

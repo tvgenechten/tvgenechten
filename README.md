@@ -39,9 +39,9 @@
 
 | project | commits | pushed |
 | --- | --: | --- |
-| Academic Work | 149 | 19 hours ago |
-| private work (53 repos) | 8 | 1 day ago |
-| scoolio-demo | 1 | 6 days ago |
+| private work (53 repos) | 8 | 2 hours ago |
+| Academic Work | 149 | 3 hours ago |
+| scoolio-demo | 1 | 7 days ago |
 
 <sub>Regenerated daily by <a href="./render.ts">render.ts</a> — last run 2026-12-25. The same numbers as data: <a href="./ship-log.json">ship-log.json</a>.</sub>
 
