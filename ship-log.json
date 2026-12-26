@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedOn": "2026-12-25",
+  "generatedOn": "2026-12-26",
   "login": "tvgenechten",
   "contributions": {
     "pastYear": 7670,
@@ -41,7 +41,7 @@
       ],
       "meta": "since",
       "firstCreatedAt": "2024-09-17T12:58:57Z",
-      "lastPushedAt": "2026-12-25T03:11:55Z",
+      "lastPushedAt": "2026-12-26T03:09:51Z",
       "active": true
     }
   ],
@@ -88,20 +88,12 @@
   },
   "recent": [
     {
-      "kind": "private",
-      "id": null,
-      "repo": null,
-      "repoCount": 53,
-      "commits": 8,
-      "pushedAt": "2026-12-25T15:37:08Z"
-    },
-    {
       "kind": "project",
       "id": "academic",
       "repo": null,
       "repoCount": 8,
-      "commits": 149,
-      "pushedAt": "2026-12-25T03:11:55Z"
+      "commits": 107,
+      "pushedAt": "2026-12-26T03:09:51Z"
     },
     {
       "kind": "public",
