@@ -24,7 +24,7 @@
 
 <!-- stats:start -->
 
-**7,669** contributions in the past year · **16** this week · **0-day** current streak
+**7,669** contributions in the past year · **12** this week · **0-day** current streak
 
 | project | commits | repos | stack | activity |
 | --- | --: | --: | --- | --- |
@@ -33,16 +33,16 @@
 
 **Languages** (last 12 months): TypeScript 48% · Java 24% · Blade 10% · C# 7% · PHP 4% · Dart 3%
 
-**Contributions** (2025-12-28 → 2026-12-28): 276 active days of 366 · longest streak **106 days** · busiest week **522** · busiest day **164** · **72** repositories touched · building since sep 2024
+**Contributions** (2025-12-28 → 2026-12-29): 276 active days of 367 · longest streak **106 days** · busiest week **522** · busiest day **164** · **72** repositories touched · building since sep 2024
 
 **Pushed in the last 14 days**
 
 | project | commits | pushed |
 | --- | --: | --- |
-| Academic Work | 93 | 3 hours ago |
+| Academic Work | 73 | 10 hours ago |
 | scoolio-demo | 1 | 10 days ago |
 
-<sub>Regenerated daily by <a href="./render.ts">render.ts</a> — last run 2026-12-28. The same numbers as data: <a href="./ship-log.json">ship-log.json</a>.</sub>
+<sub>Regenerated daily by <a href="./render.ts">render.ts</a> — last run 2026-12-29. The same numbers as data: <a href="./ship-log.json">ship-log.json</a>.</sub>
 
 <!-- stats:end -->
 
