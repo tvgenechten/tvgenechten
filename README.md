@@ -24,25 +24,25 @@
 
 <!-- stats:start -->
 
-**7,688** contributions in the past year · **4** this week · **2-day** current streak
+**7,688** contributions in the past year · **4** this week · **0-day** current streak
 
 | project | commits | repos | stack | activity |
 | --- | --: | --: | --- | --- |
-| OnShift | 1,751 | 4 | java · next.js · react native expo · react | pushed 7 weeks ago |
+| OnShift | 1,751 | 4 | java · next.js · react native expo · react | pushed 8 weeks ago |
 | Academic Work | 2,908 | 8 | c# · typescript · php · blade | since sep 2024 |
 
 **Languages** (last 12 months): TypeScript 48% · Java 24% · Blade 10% · C# 7% · PHP 4% · Dart 3%
 
-**Contributions** (2025-12-28 → 2026-12-30): 278 active days of 368 · longest streak **106 days** · busiest week **525** · busiest day **164** · **72** repositories touched · building since sep 2024
+**Contributions** (2025-12-28 → 2026-12-31): 278 active days of 369 · longest streak **106 days** · busiest week **525** · busiest day **164** · **72** repositories touched · building since sep 2024
 
 **Pushed in the last 14 days**
 
 | project | commits | pushed |
 | --- | --: | --- |
-| Academic Work | 72 | 9 hours ago |
+| Academic Work | 53 | 13 hours ago |
 | scoolio-demo | 1 | 12 days ago |
 
-<sub>Regenerated daily by <a href="./render.ts">render.ts</a> — last run 2026-12-30. The same numbers as data: <a href="./ship-log.json">ship-log.json</a>.</sub>
+<sub>Regenerated daily by <a href="./render.ts">render.ts</a> — last run 2026-12-31. The same numbers as data: <a href="./ship-log.json">ship-log.json</a>.</sub>
 
 <!-- stats:end -->
 
