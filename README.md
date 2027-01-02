@@ -33,16 +33,15 @@
 
 **Languages** (last 12 months): TypeScript 48% · Java 24% · Blade 10% · C# 7% · PHP 4% · Dart 3%
 
-**Contributions** (2025-12-28 → 2027-01-01): 278 active days of 370 · longest streak **106 days** · busiest week **525** · busiest day **164** · **72** repositories touched · building since sep 2024
+**Contributions** (2025-12-28 → 2027-01-02): 278 active days of 371 · longest streak **106 days** · busiest week **525** · busiest day **164** · **72** repositories touched · building since sep 2024
 
 **Pushed in the last 14 days**
 
 | project | commits | pushed |
 | --- | --: | --- |
-| Academic Work | 20 | 19 hours ago |
-| scoolio-demo | 1 | 2 weeks ago |
+| Academic Work | 17 | 16 minutes ago |
 
-<sub>Regenerated daily by <a href="./render.ts">render.ts</a> — last run 2027-01-01. The same numbers as data: <a href="./ship-log.json">ship-log.json</a>.</sub>
+<sub>Regenerated daily by <a href="./render.ts">render.ts</a> — last run 2027-01-02. The same numbers as data: <a href="./ship-log.json">ship-log.json</a>.</sub>
 
 <!-- stats:end -->
 
